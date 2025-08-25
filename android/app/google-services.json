@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72555947537",
+    "project_id": "argpoolbooking",
+    "storage_bucket": "argpoolbooking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72555947537:android:d3b50254ac419e0775b3b0",
+        "android_client_info": {
+          "package_name": "com.argresort"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqCwjykhy0G7-sGONuXDMhnhdU2lfWRPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
